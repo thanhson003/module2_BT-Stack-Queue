@@ -37,7 +37,7 @@ public class Parentheses {
     public static void main(String[] args) {
         String test1 = "s * (s – a) * (s – b) * (s – c)";
         String test2 = "(– b + (b2 – 4*a*c)^0.5) / 2*a";
-        String test3 = "a * (b + c) - [d / {e}]"; // Có chứa ký tự khác ngoài ngoặc
+        String test3 = "a * (b + c) - [d / {e}]"; 
         String test4 = "(";
         String test5 = "s * (s – a) * (s – b * (s – c) ";
         String test6 = "s * (s – a) * s – b) * (s – c) ";
