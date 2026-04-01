@@ -3,9 +3,9 @@ import java.util.Scanner;
 
 public class Conversion {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+        Scanner input = new Scanner(System.in);
         System.out.print("Enter a number: ");
-        int number = sc.nextInt();
+        int number = input.nextInt();
         Stack<Integer> stack = new Stack<>();
 
         while (number > 0) {
@@ -15,7 +15,7 @@ public class Conversion {
         while (!stack.isEmpty()) {
             System.out.print(stack.pop());
         }
-        sc.close();
+        input.close();
 
     }
 }
